@@ -162,10 +162,13 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 <div align="center">
 
-### 🔍 Currently seeking internship opportunities in AI/ML Engineering  
+### 🔍 Currently seeking opportunities in AI/ML Engineering  
 **📍 Location**: Berlin/Germany  
-**⏰ Duration**: Flexible (3-6 months)  
 **🎯 Interest**: Production AI systems, not just research
+
+**Available for:**
+- 🎓 **Internships** (Pflichtpraktikum): 3-6 months, full-time
+- 💼 **Working Student** positions: 15-20 hours/week alongside studies
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="500">
 
