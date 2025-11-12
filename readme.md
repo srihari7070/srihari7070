@@ -3,7 +3,7 @@
 # 🕵️‍♂️ Srihari Ananthan
 *AI/ML Engineer | Digital Detective | Code Investigator*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E8B57&center=true&vCenter=true&width=600&lines=Building+AI+Systems+That+Actually+Work+%F0%9F%9A%80;M.Sc.+Student+%7C+Big+Data+%26+AI+%F0%9F%A7%A0;Berlin%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA+%7C+Production+Ready;Seeking+Pflichtpraktikum+%F0%9F%94%8D)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E8B57&center=true&vCenter=true&width=600&lines=Building+AI+Systems+That+Actually+Work+%F0%9F%9A%80;Ex-Wipro+%7C+Ex-Kimberly-Clark+%F0%9F%92%BC;Berlin%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA+%7C+Production+Ready;Currently+M.Sc.+Student+%F0%9F%8E%93)](https://git.io/typing-svg)
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 
@@ -11,17 +11,17 @@
 
 ---
 
-## 🎯 Quick Facts
+## 🎯 About Me
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
-- 🎓 **M.Sc. Computer Science** - Big Data & AI at SRH Berlin
-- 📊 **Current GPA**: 1.3 (German system) - **Excellent** ⭐
-- 💼 **Experience**: 3+ years building enterprise software
-- 🌍 **Location**: Berlin, Germany 🇩🇪
-- 🔍 **Mission**: Seeking AI/ML Engineering Pflichtpraktikum
-- 🚀 **Philosophy**: Ship production AI, not just notebooks
-- ⚡ **Superpower**: Turning complex ML into working systems
+- 🎓 **Currently**: M.Sc. Computer Science (Big Data & AI) at SRH Berlin
+- 💼 **Background**: Ex-Wipro, Ex-Kimberly-Clark (3+ years building enterprise software)
+- 🌍 **Based in**: Berlin, Germany 🇩🇪
+- 🔍 **Passionate about**: Building production AI systems that actually work
+- 🚀 **Philosophy**: Ship working code, not just research papers
+- ⚡ **Specialty**: Making AI systems reliable for real users
+- 🎮 **Fun fact**: I gamify everything, including my own life!
 
 <br clear="right"/>
 
@@ -38,7 +38,7 @@
 Location: Berlin, Germany
 Suspect: Srihari Ananthan  
 Crime: Building suspiciously good AI systems
-Evidence: Multiple repositories, academic excellence, production experience
+Evidence: Multiple repositories, enterprise experience, production apps
 Status: 🔓 CASE OPEN - Investigation in progress...
 ```
 
@@ -47,7 +47,7 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 ---
 
-## 🚀 Evidence Vault (Projects)
+## 🚀 Evidence Vault (My Projects)
 
 <table>
 <tr>
@@ -60,9 +60,9 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white">
 
-**🎯 Impact**: RPG-style life gamification  
-**⚡ Tech**: Flask + SQLite + Groq API  
-**🏆 Achievement**: Full-stack production app
+**🎯 What it does**: RPG-style life gamification  
+**⚡ Built with**: Flask + SQLite + Groq API  
+**🏆 Cool feature**: AI mentor for task suggestions
 
 </td>
 <td width="50%" valign="top">
@@ -74,9 +74,9 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white">
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
 
-**🎯 Impact**: Educational content platform  
-**⚡ Tech**: FastAPI + Native Android  
-**🏆 Achievement**: AI content generation
+**🎯 What it does**: Educational content platform  
+**⚡ Built with**: FastAPI + Native Android  
+**🏆 Cool feature**: AI generates 1500+ cards/day
 
 </td>
 </tr>
@@ -89,9 +89,9 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 <img src="https://img.shields.io/badge/n8n-FF6D6D?style=for-the-badge&logo=n8n&logoColor=white">
 <img src="https://img.shields.io/badge/Claude-5A17EE?style=for-the-badge&logo=anthropic&logoColor=white">
 
-**🎯 Impact**: End-to-end application pipeline  
-**⚡ Tech**: n8n + Claude API + Web scraping  
-**🏆 Achievement**: Meta-automation
+**🎯 What it does**: End-to-end application pipeline  
+**⚡ Built with**: n8n + Claude API + Web scraping  
+**🏆 Cool feature**: Meta-automation (automating my job hunt!)
 
 </td>
 <td width="50%" valign="top">
@@ -103,9 +103,9 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white">
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white">
 
-**🎯 Impact**: Academic research project  
-**⚡ Tech**: TensorFlow + Azure + PySpark  
-**🏆 Achievement**: Under professor supervision
+**🎯 What it does**: Academic research project  
+**⚡ Built with**: TensorFlow + Azure + PySpark  
+**🏆 Cool feature**: Real supply chain optimization
 
 </td>
 </tr>
@@ -113,7 +113,7 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 ---
 
-## 💻 Arsenal (Tech Stack)
+## 💻 My Tech Arsenal
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 ---
 
-## 📊 Detective Stats
+## 📊 GitHub Detective Stats
 
 <div align="center">
   
@@ -158,14 +158,14 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 ---
 
-## 🎯 Current Mission Status
+## 🎯 What I'm Up To
 
 <div align="center">
 
-### 🔍 Seeking: Pflichtpraktikum in AI/ML Engineering  
+### 🔍 Currently seeking internship opportunities in AI/ML Engineering  
 **📍 Location**: Berlin/Germany  
-**⏰ Duration**: 3-6 months  
-**🎯 Focus**: Production AI systems, not just research
+**⏰ Duration**: Flexible (3-6 months)  
+**🎯 Interest**: Production AI systems, not just research
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="500">
 
@@ -173,34 +173,32 @@ Status: 🔓 CASE OPEN - Investigation in progress...
 
 ---
 
-## 📈 Professional Journey
+## 📈 My Journey So Far
 
 ```mermaid
 timeline
-    title The Making of an AI Engineer
+    title From Electronics to AI
     
     2017-2021 : 🎓 B.Tech Electronics & Communication
               : Manipal Institute of Technology
-              : CGPA: 8.27/10
+              : Learned programming, built cool projects
               
-    2021     : 💼 Software Developer
-             : Kimberly-Clark Analytics Team  
-             : Built NLP sentiment analysis (85% accuracy)
+    2021     : 💼 Started at Kimberly-Clark
+             : Analytics Team  
+             : Built my first NLP sentiment analysis system
              
-    2021-2024 : 🚀 Senior Software Developer
-              : Wipro - myBenefits Platform
-              : 100k+ users, 10+ countries
-              : 40% reduction in manual processes
+    2021-2024 : 🚀 Wipro - Senior Software Developer
+              : myBenefits Platform (100k+ users!)
+              : Learned to build enterprise-scale systems
               
-    2024-Present : 🧠 M.Sc. Computer Science
-                 : SRH Berlin - Big Data & AI
-                 : GPA: 1.3 (Excellent)
-                 : Leading supply chain ML research
+    2024-Present : 🧠 M.Sc. Computer Science in Berlin
+                 : SRH University - Big Data & AI
+                 : Now building the future with AI!
 ```
 
 ---
 
-## 🌟 Connect & Collaborate
+## 🌟 Let's Connect!
 
 <div align="center">
 
@@ -208,7 +206,7 @@ timeline
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srihari7070)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asrihari707@gmail.com)
 
-**📍 Currently in Berlin, Germany** | **🇩🇪 German Work Permit Holder** | **🚀 Ready to Ship AI**
+**📍 Currently in Berlin, Germany** | **🇩🇪 German Work Permit Holder** | **🚀 Ready to Build Cool AI Stuff**
 
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 
