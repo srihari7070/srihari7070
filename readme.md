@@ -26,21 +26,18 @@
 <br clear="right"/>
 
 ---
-
-## 🕵️‍♂️ The Case of the Missing Production AI
-*Elementary, my dear Watson... or should I say, my dear recruiter?*
+## 🕵️‍♂️ The Case of the Missing GPU
+*Elementary, my dear Watson... or should I say, my dear investigator?*
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
 
-**🔍 CASE FILE #2024-BERLIN**
-```
-Location: Berlin, Germany
-Suspect: Srihari Ananthan  
-Crime: Building suspiciously good AI systems
-Evidence: Multiple repositories, enterprise experience, production apps
-Status: 🔓 CASE OPEN - Investigation in progress...
-```
+---
+
+### **🚨 NEW CASE FILE: The Apex Core Heist**
+**The Pitch:** A record-breaking GPU has been stolen and hidden in plain sight among older demo PCs. Your mission: Analyze the forensic evidence, identify the machine with the anomalous performance, and decrypt the disarming password before the self-destruct sequence is complete.
+
+[![Solve the Mystery](https://img.shields.io/badge/START%20INVESTIGATION-2675b3?style=for-the-badge&logo=github)](https://github.com/srihari7070/Mystery-Game)
 
 *The mystery continues... Check back for new clues and evidence!*
 </div>
